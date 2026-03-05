@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div>
+        <div class="container border border-1 border-dark mt-5 main">
+            <div class="mt-5">
+                    <input id="output" style="width: 100%; height: 60px;background-color: rgb(23, 91, 150); border-radius: 20px; border: none; font-size: 30px; color: white;" type="text">
+                </div>
+            <div class="cal-key  pt-5">
+                <button type="button" onclick="clearAll()" class="operate">AC</button>
+                <button type="button" onclick="deleteData()" class="operate">DEL</button>
+                <button type="button" onclick="displayData('%')" class="operate">%</button>
+                <button type="button" onclick="displayData('/')" class="operation">/</button>
+                <button type="button" onclick="displayData('7')" class="numbers">7</button>
+                <button type="button" onclick="displayData('8')" class="numbers">8</button>
+                <button type="button" onclick="displayData('9')" class="numbers">9</button>
+                <button type="button" onclick="displayData('*')" class="operation">*</button>
+                <button type="button" onclick="displayData('4')" class="numbers">4</button>
+                <button type="button" onclick="displayData('5')" class="numbers">5</button>
+                <button type="button" onclick="displayData('6')" class="numbers">6</button>
+                <button type="button" onclick="displayData('-')" class="operation">-</button>
+                <button type="button" onclick="displayData('1')" class="numbers">1</button>
+                <button type="button" onclick="displayData('2')" class="numbers">2</button>
+                <button type="button" onclick="displayData('3')" class="numbers">3</button>
+                <button type="button" onclick="displayData('+')" class="operation">+</button>
+                <button type="button" onclick="displayData('0')" class="number-zero">0</button>
+                <button type="button" onclick="displayData('.')" class="numbers">.</button>
+                <button type="button" onclick="displayResult()" class="operation">=</button>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
